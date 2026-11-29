@@ -23,6 +23,7 @@ tags: [campaign, factions]
 - The tomb imagery suggests a Thornswild champion defending people from lizardfolk raiders.
 - Vakish says the elven tribes of Thornswild have been out of contact for a century or more because of the fog.
 - The party now holds the Belt of the Thornswild.
+- In Session 24 the party read a Quasqueton journal that says elves in Thornswild claimed the seed that became [[npc-greenheart|Greenheart]]. Their city and present circumstances remain unknown.
 
 ## What The Players Know
 
@@ -43,3 +44,9 @@ tags: [campaign, factions]
 ## Notes / Uncertainty
 
 - The tomb murals are partial evidence; do not overstate the tribes' history or fate. The fog explains the cutoff, not necessarily what happened to the people beyond it.
+
+## Garden Connections
+
+- [Thornswild](../places/location-thornswild)
+- [Greenheart](../people/npc-greenheart)
+- [Greenheart's Captives and Heart Seed](../active-leads/thread-greenheart-captives)

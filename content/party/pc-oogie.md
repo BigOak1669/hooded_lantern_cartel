@@ -21,7 +21,7 @@ Oogie is a Mycellan seer whose trances, omens, and unusual perspective make him 
 
 ## Current Situation
 
-Oogie is with the party in [[location-quasqueton|Quasqueton’s]] entrance guardroom after [[2026_1115 Session 23|Session 23]]. He recovered 90 gold and two tactical healing potions from beneath the study bed, restored Sab’s luck, and pulled back the curtain to reveal Mazzah’s sitting room.
+Oogie is with the party in Melissa's bedroom in [[location-quasqueton|Quasqueton]] after [[2026_1122 Session 24|Session 24]]. Grond gave him the [[item-obsidian-spear|+1 obsidian spear]]. Oogie uncovered the mirror and tried to draw Orlin away before the doubles emerged. His double fled into the passage.
 
 ## Documented Spells and Abilities
 
@@ -30,6 +30,7 @@ This is a record of confirmed choices and demonstrated abilities, not a complete
 - **Trance:** grants another creature a luck token and has accompanied shared glimpses of possible futures, including the tablet chamber and the Three Cairns encounter.
 - **Evoke Rage:** usually called Rage in play; empowers a companion's strength and damage. Its normal duration requires the target to keep attacking; the extended stealth use in Session 19 was a temporary allowance.
 - **Fate:** selected as his tier-two spell in Session 20; damages a target and removes its luck tokens. Cast twice against the many-eyed hunter in Session 21, dealing ten and eight damage.
+- **Read the Runes:** asks the gods a yes-or-no question. Oogie used it in Session 24 to learn that the pantry's intended diners were dead. The second casting attempt failed, and the spell was unavailable until his next long rest.
 - **Foresight and luck support:** uses called Omen in play have revealed possible dangers and restored companions' luck. The record does not establish Omen as a separate learned spell.
 - **Rapport spores:** used to enable direct communication with Nara and the party in the marked mound, and with the many-eyed hunter, Sab, and Orlin in Session 21. The latter use was described as ten rounds of psychic understanding without a shared language.
 - **Mycelial contact:** connected to Quasqueton's growth and perceived Greenheart's nursery and its altered rats. The wider limits of this ability remain unstated.
@@ -53,6 +54,7 @@ This is a record of confirmed choices and demonstrated abilities, not a complete
 
 ## Notable Possessions
 
+- [[item-obsidian-spear|+1 obsidian spear]], with any further properties awaiting identification
 - [[item-cobra-headed-staff|Staff of the Cobra]]
 - Rough copy of the tablet's Barrow Mounds map
 - Returning dagger, passed to him by Sab
@@ -83,3 +85,4 @@ The copied tablet map is explicitly imperfect. Its larger geography should be tr
 - [Serpent-and-Skull Marked Mound](../places/location-serpent-skull-marked-mound)
 - [Tongue of the Beast](../items/item-wooden-tongue-carving)
 - [Talisman of the Beastmaster](../items/item-claw-and-bone-talisman)
+- [Obsidian Spear](../items/item-obsidian-spear)

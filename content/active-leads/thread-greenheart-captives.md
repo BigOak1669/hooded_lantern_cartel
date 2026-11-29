@@ -12,27 +12,29 @@ tags: [campaign, active-leads]
 
 If successful, Greenheart will provide a heart seed and asks that it be returned to its northern home. No seed has changed hands. In [[2026_1101 Session 21|Session 21]], the party killed one many-eyed hunter in the upper corridors and found a separate nursery of mothers and young. Those greenkin were not established as rescued captives. No rescue or peace agreement was completed; the party later reached a pool chamber without descending.
 
+In [[2026_1122 Session 24|Session 24]], the party identified the controller as [[npc-mother-below|the Mother Below, Specimen IX]], and found “Seal the caves” carved into Rogahn's desk. The party is still looking for a way down and has no new information about the captives' condition.
+
 ## Why It Matters
 
-The request gives the expedition an immediate objective involving Quasqueton's living inhabitants and a possible later journey north. The sap vision showed a seed stolen from an elven forest city by a purple-robed wizard, whom the party suspects was Zelligar. Neither his identity nor the forest's present condition is confirmed.
+The request gives the expedition an immediate objective involving Quasqueton's living inhabitants and a possible later journey north. The sap vision showed a seed stolen from an elven forest city by a purple-robed wizard, whom the party suspects was Zelligar. The journals trace the original seed to [[location-thornswild|Thornswild]]. The wizard's identity, the exact city, and the forest's present condition remain unconfirmed.
 
 ## What Remains Uncertain
 
 - The hunters' species, number, and exact base. One mostly humanoid arachnid-orc was encountered; the psychic link connected it to a spiderlike controller and rat-catching for food. Its descent from Quasqueton's historical captive orcs remains speculation.
 - The captives' number and condition, and whether rescue or negotiation can secure peace.
-- A route to the captors. The broad stair leads to the first floor and an untested water shaft continues deeper. The possible waterfall cave is unverified.
+- A route to the captors. The water shaft continues below the first floor, and a possible hollow behind the waterfall remains untested. The desk inscription does not locate a cave entrance or establish that it was sealed.
 - The northern home's name, destination, current state, and the seed's transport needs.
 - Whether and how the resident rats would relocate; they prefer a more open, safe environment.
 
 ## Hunter and Controller
 
-Oogie, Sab, and Orlin shared the hunter's psychic imagery through rapport spores. They saw a great female humanoid-spider figure in a cavernous space, controlling orcish creatures with varying arachnid traits. The hunter conveyed remorse at failing a duty involving catching rats for food. Gradrick and Grond were outside the direct link; the others were expected to relay the information. The vision does not establish the controller's name or location, or whether killing her would free the hunters. “Spider queen” is party shorthand.
+Oogie, Sab, and Orlin shared the hunter's psychic imagery through rapport spores. They saw a great female humanoid-spider figure in a cavernous space, controlling orcish creatures with varying arachnid traits. The hunter conveyed remorse at failing a duty involving catching rats for food. Gradrick and Grond were outside the direct link. The later study papers give the controller's name and describe mind-to-mind communication and obedience among venom recipients. The party still does not know where she is, how each hunter is bound, or whether it could free them.
 
 The encountered hunter carried a hooked spear and web-like net. After surrendering at Sab's crossbow point and being tied by Gradrick, it spat purple liquid at Orlin that fizzed against stone. He dodged; Oogie's second Fate casting killed it. The weapons were dropped, with no explicit collection.
 
 ![Many-eyed hunter illustration shared during Session 21](../assets/session-21-silkbound-net.png)
 
-![Illustration shared for the psychic vision; no in-world name established](../assets/session-21-spiderlike-controller.png)
+![Illustration shared for the psychic vision of the Mother Below](../assets/session-21-spiderlike-controller.png)
 
 ## Other Upper-Nursery Discoveries
 
@@ -57,3 +59,5 @@ The opening recap associated the northbound silkbound with the one the party kil
 - [Oogie](../party/pc-oogie)
 - [Gradrick](../party/pc-gradrick)
 - [Grond](../party/pc-grond)
+- [The Mother Below](../people/npc-mother-below)
+- [Thornswild](../places/location-thornswild)

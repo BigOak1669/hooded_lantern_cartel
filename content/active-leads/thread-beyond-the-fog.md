@@ -14,6 +14,8 @@ Thornswild is part of the same horizon: the flooded ceremonial tomb preserved el
 
 The Session 15 Hollow Gate writ added Quasqueton as another destination beyond the immediate mound work. In Session 17, Mazzah and the road fork established it as a separate stronghold. The party chose Quasqueton, crossed beyond the mounds, and reached its exterior; Castle Zentolin and Thornswild remain wider deferred directions.
 
+In [[2026_1122 Session 24|Session 24]], journals recovered in Quasqueton traced [[npc-greenheart|Greenheart's]] original seed to Thornswild. If the party returns the captives or secures peace, Greenheart has asked it to take a heart seed back to its northern home. The city and route remain open.
+
 ## Why It Persists
 
 The party has indicated interest in moving on as it grows in power, and teleportation may eventually change the practical shape of travel. This is therefore a durable regional direction even while a local Helix investigation occupies the immediate foreground.
@@ -36,3 +38,4 @@ The established player-facing name is Castle Zentolin; alternate map spellings r
 - [Quasqueton / Hollow Gate](../places/location-quasqueton)
 - [Writ of the Hollow Gate](../items/item-writ-of-hollow-gate)
 - [The Hollow Gate Writ](../active-leads/thread-hollow-gate-writ)
+- [Greenheart's Captives and Heart Seed](../active-leads/thread-greenheart-captives)

@@ -34,6 +34,10 @@ The rats would prefer a more open, safe environment. Neither their relocation no
 
 In [[2026_1101 Session 21|Session 21]], the party killed one many-eyed hunter after psychic contact connected it to a spiderlike controller and rat-catching for food. A separate hidden storeroom sheltered four greenkin mothers and roughly thirty young; Orlin reassured them and gave a ration. Its concealed entrance began repairing itself. These inhabitants were not identified as the missing captives. No captives were returned, no peace was secured, and no heart seed was received. The party ended at an old exercise room rather than in Greenheart's chamber.
 
+## What the Study Journals Revealed
+
+In [[2026_1122 Session 24|Session 24]], the party read that the original seed was taken from elves in [[location-thornswild|Thornswild]]. The journals describe how it survived removal, seemed to draw warmth from stone, favored darkness and water, and feared fire. The researchers fused its growth with rats and hoped to put the plant and altered creatures to use. The city in Greenheart's vision remains unnamed, and no seed has been transferred to the party.
+
 ## Garden Connections
 
 - [Parent: Quasqueton / Hollow Gate](../places/location-quasqueton)
@@ -42,3 +46,5 @@ In [[2026_1101 Session 21|Session 21]], the party killed one many-eyed hunter af
 - [Oogie](../party/pc-oogie)
 - [Orlin](../party/pc-orlin)
 - [Greenheart's Captives and Heart Seed](../active-leads/thread-greenheart-captives)
+- [Thornswild](../places/location-thornswild)
+- [The Mother Below](../people/npc-mother-below)

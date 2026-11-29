@@ -14,6 +14,7 @@ tags: [campaign, items]
 - **[Blue Cloud Weightlessness Substance](item-blue-cloud-potion)** — A bottle of blue, cloud-filled substance found in Tornar's rooms and held by Orlin. Mazzah demonstrated that a drop makes an object weightless. He said one creature could take flight from a concentrated use, while spreading it among…
 - **[Charm Person Spell Scroll](item-charm-person-spell-scroll)** — Spell scroll recovered from a flooded sarcophagus in Session 10 and identified in Session 11 as *Charm Person*, a witch spell.
 - **[Jewel of Barbalt](item-jewel-of-barbalt)** — Sab found this coconut-sized cut ruby in a wooden display case inside a trapped desk drawer in Quasqueton's hidden study. In Session 23, Mazzah identified it through the curtained portal.
+- **[Obsidian Spear](item-obsidian-spear)** — A **+1 spear** with a thick haft and a knapped black obsidian head. In Session 24, Grond found it in a leather-wrapped wooden case under Rogahn's bed in Quasqueton and gave it to Oogie.
 - **[Owl of Magnus](item-crystal-owl)** — The Owl of Magnus is a magical crystal owl recovered from one of Vakish's barrow leads and identified by Mazzah. Its bound user can see through its eyes at a distance, making it one of the party's strongest scouting tools.
 - **[Potion of Invisibility](item-potion-of-invisibility)** — Previously unidentified vial recovered from the ghoul and identified by Maza in this session.
 - **[Returning Dagger](item-returning-dagger)** — Magical dagger originally held by Sab that returns when thrown and called/thought back.

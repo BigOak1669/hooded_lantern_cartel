@@ -19,10 +19,11 @@ Orlin is a Shadow Elf Beastmaster whose shapechanging, bear-form strength, heali
 - **Ancestry:** Shadow Elf.
 - **Class:** Beastmaster.
 - **Reported languages:** Bear, Canine, Common, Drow, and Elvish.
+- **Level and maximum HP:** Level four and 30 maximum HP reported at the Session 24 opening.
 
 ## Current Situation
 
-Orlin is with the party in [[location-quasqueton|Quasqueton’s]] entrance guardroom after [[2026_1115 Session 23|Session 23]]. He read Marevak’s portrait dedication, took the loose study papers, kept an ordinary cloak clasp found in the guest room, and opened the door onto Mazzah’s curtain.
+Orlin is with the party in Melissa's bedroom in [[location-quasqueton|Quasqueton]] after [[2026_1122 Session 24|Session 24]]. His study papers identified the Mother Below as Specimen IX. He opened the hidden panel into Rogahn's room, tested the mirror, and stomped its larger shards. His double led the others into the passage.
 
 ## Documented Spells and Abilities
 
@@ -80,3 +81,4 @@ His second talent remains unidentified: Danny remembered a possible Strength, Co
 - [Serpent-and-Skull Marked Mound](../places/location-serpent-skull-marked-mound)
 - [Tornar](../people/npc-tornar)
 - [Blue Cloud Weightlessness Substance](../items/item-blue-cloud-potion)
+- [Quasqueton / Hollow Gate](../places/location-quasqueton)

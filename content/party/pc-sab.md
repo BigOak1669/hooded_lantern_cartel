@@ -22,7 +22,7 @@ Sab is the party's halfling priest: an Old Gods devotee, healer, anti-undead spe
 
 ## Current Situation
 
-Sab is with the party in [[location-quasqueton|Quasqueton’s]] entrance guardroom after [[2026_1115 Session 23|Session 23]]. She kept the cased [[item-jewel-of-barbalt|Jewel of Barbalt]] in the bag of holding for safekeeping, used the portal to have her shield identified, and left her old shield at camp. She still carries the brass key recovered at the pools.
+Sab is with the party in Melissa's bedroom in [[location-quasqueton|Quasqueton]] after [[2026_1122 Session 24|Session 24]]. She recognized the doubles, shattered the mirror with her crossbow, and covered the moving shards. She left the old shield and fishing pole at the entrance camp and still carries the brass key and the cased [[item-jewel-of-barbalt|Jewel of Barbalt]].
 
 ## Documented Spells and Abilities
 

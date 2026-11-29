@@ -13,34 +13,34 @@ The search for a stolen corpse in the Barrow Mounds led the Hooded Lantern Carte
 
 ## Where Things Stand
 
-The party and [[npc-katherine-guy|Katherine Guy]] have returned to the first-floor entrance guardroom in [[location-quasqueton|Quasqueton]]. They set up camp after finishing their upper-floor sweep. Play paused before a completed rest or a shared reading of the study papers and journals.
+The party and [[npc-katherine-guy|Katherine Guy]] are in Melissa's bedroom on the first floor of [[location-quasqueton|Quasqueton]]. From the entrance guardroom they passed through the fountain hall, kitchen and refectory, audience chamber, and Rogahn's hidden bedroom. The first-floor sweep is still in progress.
 
-[[npc-greenheart|Greenheart]] still wants its children returned or peace secured with the web-using captors. Oogie, Sab, and Orlin saw a spiderlike controller through a silkbound hunter's psychic imagery. The hunter was killed in the upper corridor and a second silkbound was found dead by a corrosive pool. No captives or heart seed have been recovered.
+Four doubles escaped into the passage beneath the staircase after the group uncovered Melissa's mirror. Their tracks faded out. Sab shattered the mirror and covered the shards, which no longer pose a threat.
 
-The upper floor holds a smithy, torch-making materials, and a hidden repair cache. [[npc-lumpy|Lumpy's]] shop reopened in Session 23, and the party is unsure it will still be accessible on the next visit. The purple-curtained passage let Splat and items cross to [[npc-mazzah|Mazzah's]] sitting room and back. The tower-side attempt to reopen the drawn curtain failed. The [[item-writ-of-hollow-gate|Hollow Gate writ's]] legal force remains unresolved.
+[[npc-greenheart|Greenheart]] still wants its children returned or peace with the web-using captors. The party identified the controller from the study papers, and the journal traced the original seed to Thornswild. The captives, a route to them, and the promised heart seed remain outstanding.
 
 ## Threads in Motion
 
-- **[[thread-greenheart-captives|Greenheart's captives and heart seed]].** The controller's whereabouts and the captives' condition remain unknown. A broad stair leads to the first floor and a water shaft continues beyond it, but the party has yet to locate a route to the captors.
-- **The hidden study.** Orlin and Gradrick brought back papers and journals. The portrait credits Marevak with guiding the builders. At camp the party plans to compare the loose note mentioning “IX” and the account of root experiments with what it learned about the silkbound controller and the stolen seed. Both connections are unresolved.
-- **Quasqueton as a stronghold.** The upper resources make repairs and longer expeditions more plausible. The entrance voice, Orcish blood message, brass key's lock, and incense source remain open leads. The gray syrupy basin in the pool chamber has not been identified as the deadly pool from Oogie's earlier vision.
-- **Mazzah and Helix.** Mazzah examined objects through the open curtain during the encounter. The party is unsure whether the doorway will still work. Mazzah does not know what caused it and plans to investigate. He also holds Tornar’s separate journals for study.
+- **[[thread-greenheart-captives|Greenheart's captives and heart seed]].** The notes identify the controller as [[npc-mother-below|the Mother Below, Specimen IX]]. Her whereabouts and the captives' condition remain unknown. “Seal the caves” on Rogahn's desk is a new lead.
+- **[[2026_1122 Session 24#Encounters / Combat Outcomes|The mirror doubles]].** Copies of Orlin, Oogie, Gradrick, and Katherine Guy escaped. Their tracks faded in the passage, and their whereabouts remain unknown.
+- **[[thread-hollow-gate-writ|Quasqueton as a stronghold]].** The kitchen and refectory could serve a large group once repaired. The upper floor holds a smithy, torch-making materials, and repair supplies. The writ's legal force, entrance voice, Orcish blood message, brass key's lock, and incense source are still open.
+- **Mazzah and Helix.** Splat and objects crossed the open curtain both ways. Mazzah could not find the opening after it was drawn and plans to investigate. [[npc-lumpy|Lumpy's]] door reopened in Session 23. Neither threshold was tested this session. Mazzah also holds Tornar's separate journals.
 - **Mort and the Barrow Mounds.** Mort was last seen sleeping in the marked mound. The Fair Church knows and would welcome him back. The marked mound's north altar, the Broken-Sigil Mound, and the recurring Steel Bone Brotherhood pressure remain unresolved.
 
 ## Recent Discoveries
 
-- The hidden study held the [[item-jewel-of-barbalt|Jewel of Barbalt]], two tactical healing potions, 90 gold, and a [[item-beetle-potion-of-animal-shifting|beetle transformation potion]]. Sab is carrying the jewel for safekeeping.
-- Mazzah identified Sab's [[item-lion-faced-shield|Shield of the Lion]] as a +1 shield with a daily roar that intimidates nearby hostile creatures.
-- Pale growth lit a familiar stretch of upper corridor. Usable charcoal and materials for torches remain in the service rooms. The hidden repair cache holds beams, doors, dressed stone, and rope.
-- Lumpy's door reopened for the group and Sab bought 18 torches. The group also stocked up on oil and rations.
+- Zelligar and Marevak studied the Mother Below's venom as a way to pass messages between minds. The papers report that recipients grew unusually obedient to her.
+- The Greenheart journals describe a seed taken from Thornswild, early cultivation, and experiments joining its growth to rats.
+- Concealed panels connect the audience chamber to Rogahn's bedroom and, through a passage beneath the upper staircase, to Melissa's bedroom. The refectory's southern door remains unopened.
+- Grond gave Oogie the [[item-obsidian-spear|+1 obsidian spear]] found under Rogahn's bed. Sab still carries the cased [[item-jewel-of-barbalt|Jewel of Barbalt]] for safekeeping.
 
 ## Current Regions and Destinations
 
-- **Quasqueton.** The entrance guardroom is the party's current campsite. The first-floor interior and deeper routes remain the next areas to explore. The possible hollow behind the exterior waterfall is still untested.
+- **Quasqueton.** The entrance guardroom was the last completed camp. The group is now in the hidden first-floor bedrooms. The water shaft continues below the first floor and the possible hollow behind the exterior waterfall remains untested.
 - **Helix.** The expedition base, home of the Fair Church, Mazzah, Vakish, and the Brazen Strumpet. The curtained threshold offers a possible shortcut.
-- **The northern elven forest city.** Greenheart's reported home and the requested destination for the promised seed. The party has seen it in a vision. Its name, present state, and exact location remain unknown.
-- **The Barrow Mounds, Castle Zentolin, and Thornswild.** These remain separate leads beyond the Quasqueton expedition.
+- **[[location-thornswild|Thornswild]].** The journals place the original seed here. The city shown in Greenheart's vision, its present state, and the route to it remain unknown.
+- **The Barrow Mounds and Castle Zentolin.** These remain leads beyond the Quasqueton expedition.
 
 ## Party Intent
 
-Study the recovered papers and journals overnight at camp, then explore the first-floor interior and pursue the silkbound lead. The group discussed later repairs and carousing once the stronghold is secure. Session 23 awarded seven XP.
+The group is still clearing the first floor before looking for a way into the caves. It wants Mazzah to identify the new spear when it can reach him. Play stopped in Melissa's room after the mirror was covered, and Session 24 awarded six XP.

@@ -46,13 +46,21 @@ In [[2026_1108 Session 22|Session 22]], the party killed giant red centipedes in
 
 In [[2026_1115 Session 23|Session 23]], the rotating wall led to a dry study and bedroom. A portrait signed by Rogahn and Zelligar credits Marevak with guiding them. Orlin recovered desk papers that mention Zelligar and “IX,” and Gradrick took journals that reportedly mention experiments with roots. A trapped desk drawer yielded the [[item-jewel-of-barbalt|Jewel of Barbalt]]. Oogie found gold and two healing potions under the bed, and Grond found a beetle-shaped potion bottle in a separate cabinet.
 
-Pale luminous roots or vines lit a familiar upper corridor. The party successfully reopened [[npc-lumpy|Lumpy's]] supply doorway, bought supplies, and continued into a guest room with an illusory sleeper. The upper service rooms include a charcoal store with torch-making supplies, a smithy, and a water shaft that drops roughly 30 feet to the first floor and continues down. A passage to the west hid beams, rope, spare doors, and dressed stone behind a sliding wall.
+Pale luminous roots or vines resembling the growth in Greenheart's nursery lit a familiar upper corridor. The party successfully reopened [[npc-lumpy|Lumpy's]] supply doorway, bought supplies, and continued into a guest room with an illusory sleeper. The upper service rooms include a charcoal store with torch-making supplies, a smithy, and a water shaft that drops roughly 30 feet to the first floor and continues down. A passage to the west hid beams, rope, spare doors, and dressed stone behind a sliding wall.
 
 A well-kept upper-floor door opened onto a purple velvet curtain and [[location-mazahs-tower|Mazzah’s sitting room]]. Splat and objects crossed in both directions while the curtain was open. Mazzah was unable to find the opening after Sab drew the curtain. He does not know how the connection appeared and plans to investigate. The party is unsure whether either doorway will still work. A passage past ruined workers' quarters looped back toward the entrance guardroom.
 
+## First-Floor Route
+
+In [[2026_1122 Session 24|Session 24]], the party finished its guardroom rest and passed through the familiar fountain hall. The stair there leads up to the already explored upper floor. Farther along the corridor, a swollen door opened into the kitchen and pantry. The kitchen has roasting pits, chimneys, and salvageable cookware. Oogie's rune reading suggested the spoiled food was left suddenly and that its intended diners are dead.
+
+The corridor opens into a refectory with long oak tables and a raised head table. The party went north toward the audience chamber, leaving the refectory's south door closed. The chamber has two white stone thrones, a recess in the southern throne, and a fixture that looks as though it was made to be spoken into. The far hall appears to lead back toward the entrance route, although the group did not verify that connection.
+
+A pivoting wall in the audience chamber opens into Rogahn's bedroom. The desk bears the words “Seal the caves,” and the case that held Oogie's [[item-obsidian-spear|obsidian spear]] was under the bed. A second hidden panel opens onto a passage beneath the upper staircase, leading to Melissa's bedroom. Inscriptions identify Melissa as Rogahn's partner. The room still holds the gold mirror frame and its covered shards. The shards no longer pose a threat.
+
 ## Current Relevance
 
-The party and Katherine Guy set up camp in the first-floor entrance guardroom at the end of [[2026_1115 Session 23|Session 23]], following the upper-floor sweep. They intend to read the study documents together before pressing farther in. Greenheart’s rescue-or-peace request remains incomplete. The spiderlike controller is still unlocated, and the party has yet to connect the gray basin to Oogie’s earlier vision.
+The party and Katherine Guy ended Session 24 in Melissa's bedroom. Four mirror doubles ran into the hidden passage, where their tracks faded. The study records identify the silkbound controller as [[npc-mother-below|the Mother Below]] and trace Greenheart's original seed to Thornswild. Greenheart's rescue-or-peace request remains open, and access to the caves is still unconfirmed. The party has yet to connect the gray basin to Oogie's earlier vision.
 
 ## Uncertainty
 
@@ -72,3 +80,5 @@ The writ's legal force, the meaning of “lawful bearer,” the wider stronghold
 - [Mazzah](../people/npc-mazzah)
 - [Mazzah's Tower](../places/location-mazahs-tower)
 - [Jewel of Barbalt](../items/item-jewel-of-barbalt)
+- [The Mother Below](../people/npc-mother-below)
+- [Obsidian Spear](../items/item-obsidian-spear)

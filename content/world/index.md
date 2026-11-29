@@ -25,6 +25,7 @@ nav_order: 5
 - [Katherine Guy](../people/npc-katherine-guy)
 - [Lumpy](../people/npc-lumpy)
 - [Mazzah](../people/npc-mazzah)
+- [The Mother Below](../people/npc-mother-below)
 - [Vakish Baharus](../people/npc-vakish-baharus)
 
 ### Places
@@ -54,6 +55,7 @@ nav_order: 5
 - [Blue Cloud Weightlessness Substance](../items/item-blue-cloud-potion)
 - [Charm Person Spell Scroll](../items/item-charm-person-spell-scroll)
 - [Jewel of Barbalt](../items/item-jewel-of-barbalt)
+- [Obsidian Spear](../items/item-obsidian-spear)
 - [Owl of Magnus](../items/item-crystal-owl)
 - [Potion of Invisibility](../items/item-potion-of-invisibility)
 - [Returning Dagger](../items/item-returning-dagger)

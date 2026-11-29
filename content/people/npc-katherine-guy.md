@@ -20,6 +20,8 @@ In [[2026_1108 Session 22|Session 22]], Katherine tended torches and followed th
 
 In [[2026_1115 Session 23|Session 23]], Katherine illuminated the portrait in the hidden study, resisted the drawer gas, and spotted the well-kept door leading to Mazzah’s curtain. She helped carry the new supplies and ended at the entrance guardroom with the party.
 
+In [[2026_1122 Session 24|Session 24]], Katherine kept the first-floor party in torchlight, examined Rogahn's tapestries, and inspected the perfume bottles in Melissa's room. A double resembling her fled the mirror. Katherine was shaken and stayed with the party in Melissa's room.
+
 ## Garden Connections
 
 - [Parent: The Brazen Strumpet](../places/location-brazen-strumpet)

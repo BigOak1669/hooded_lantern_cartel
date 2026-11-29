@@ -14,6 +14,7 @@ tags: [campaign, people]
 - **[Katherine Guy](npc-katherine-guy)** — Katherine Guy is the party's current torchbearer and camp helper. The group hired her at the Brazen Strumpet for one gold per day, rising to two on a day involving combat.
 - **[Lumpy](npc-lumpy)** — Lumpy is the familiar rock gnome outfitter encountered through a pristine door in Quasqueton's upper passages in Session 20. He sat reading behind a desk in a warm, well-lit, well-stocked equipment room resembling the Locked and Loaded LLC…
 - **[Mazzah](npc-mazzah)** — Mazzah is Helix's eccentric wizard and the party's most reliable magical consultant. He is cooperative when approached on his terms, which are advertised by the many increasingly emphatic “do not disturb” signs around his tower.
+- **[The Mother Below](npc-mother-below)** — The Mother Below is the spiderlike figure Oogie, Sab, and Orlin glimpsed through a silkbound hunter's mind in Session 21. She appeared in a cavernous space directing similar arachnid creatures. The hunter associated its duties with…
 - **[Vakish Baharus](npc-vakish-baharus)** — Vakish Baharus owns the Rose Quartz, where he appraises and buys jewelry, curios, and saleable grave goods. He is profit-minded but has repeatedly given the party useful information rather than merely taking their loot.
 
 ## Reference

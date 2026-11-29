@@ -22,7 +22,7 @@ Gradrick is the party's goblin witch, a back-line spellcaster whose Eyebite and 
 
 ## Current Situation
 
-Gradrick is with the party in [[location-quasqueton|Quasqueton’s]] entrance guardroom after [[2026_1115 Session 23|Session 23]]. He brought back journals from the hidden study and plans to read them aloud at camp. He worked out how to open the repair-cache panel and sent Splat through Mazzah’s portal and back.
+Gradrick is with the party in Melissa's bedroom in [[location-quasqueton|Quasqueton]] after [[2026_1122 Session 24|Session 24]]. The journals he recovered traced Greenheart's original seed to Thornswild. He found “Seal the caves” in Rogahn's desk, opened the route beneath the staircase, and followed the doubles' fading tracks.
 
 ## Documented Spells and Abilities
 

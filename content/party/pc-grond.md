@@ -21,7 +21,7 @@ Grond is a kobold pit fighter and the party's most direct front-line bruiser. He
 
 ## Current Situation
 
-Grond is with the party in [[location-quasqueton|Quasqueton’s]] entrance guardroom after [[2026_1115 Session 23|Session 23]]. He found a [[item-beetle-potion-of-animal-shifting|beetle transformation potion]], exposed the guest-room illusion, and opened the hidden repairs cache after Sab and Gradrick located it.
+Grond is with the party in Melissa's bedroom in [[location-quasqueton|Quasqueton]] after [[2026_1122 Session 24|Session 24]]. He found the panel into Rogahn's bedroom, gave the [[item-obsidian-spear|spear]] from under the bed to Oogie, and found a tortoiseshell comb in Melissa's dresser. He confirmed where the doubles' footprints faded. He still holds the [[item-beetle-potion-of-animal-shifting|beetle transformation potion]].
 
 ## Documented Spells and Abilities
 
@@ -79,3 +79,4 @@ The sledgehammer is sometimes called a warhammer in noisy transcripts. The campa
 - [Tornar](../people/npc-tornar)
 - [Serpent-and-Skull Marked Mound](../places/location-serpent-skull-marked-mound)
 - [Beetle Potion of Animal Shifting](../items/item-beetle-potion-of-animal-shifting)
+- [Obsidian Spear](../items/item-obsidian-spear)

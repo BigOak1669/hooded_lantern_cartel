@@ -27,28 +27,28 @@ tags: [campaign, home]
 
 ## Latest Session
 
-**Session 23 · 2026-11-15**
+**Session 24 · 2026-11-22**
 
-The party explored a hidden study off Quasqueton's pool chamber, recovering papers, journals, 90 gold, two healing potions, and the Jewel of Barbalt. After resupplying at Lumpy's, the group found a smithy, a water shaft, a repairs cache,…
+The party identified the Mother Below as Specimen IX and traced Greenheart's seed to Thornswild. Four doubles escaped Melissa's mirror before Sab shattered it and covered the shards. Oogie gained a +1 obsidian spear.
 
-[Quick recap and detailed record →](sessions/2026_1115%20Session%2023)
+[Quick recap and detailed record →](sessions/2026_1122%20Session%2024)
 
 ## Threads in Motion
 
-- **[Bag of holding](items/item-bag-of-holding)** — Magic bag identified as having five slots.
+- **[Beyond the Fog](active-leads/thread-beyond-the-fog)** — The party's world is beginning to widen beyond Helix and the western Barrow Mounds. Oogie's fading tablet map showed more mounds and a castle beyond them. Vakish identified the castle as Castle Zentolin and described the fog as the reason…
+- **[Thornswild](places/location-thornswild)** — A once-nearby elven forest or tribal region north and east of Helix and the Barrow Mounds, now cut off by the fog.
+- **[Thornswild elven tribes](factions/faction-thornswild-elven-tribes)** — Elven people connected to the Thornswild region, the Belt of the Thornswild, and the flooded tomb's wall scenes. Vakish says they lived in a great forest north or east of the mounds before the fog cut off contact.
+- **[Greenheart](people/npc-greenheart)** — Greenheart is a sentient plant in Quasqueton's upper nursery, with three main chambers that glow and pulse like a slow heartbeat. It presides over rats altered by moss, leaves, fungi, or thorns. The party made peaceful contact in Session…
 - **[Greenheart's Captives and Heart Seed](active-leads/thread-greenheart-captives)** — Greenheart told the party that many-eyed beings below Quasqueton trap and steal its children with webs. The group agreed to try its best to return the captives or otherwise secure peace. Sab made the commitment conditional on what the…
-- **[Mazzah](people/npc-mazzah)** — Mazzah is Helix's eccentric wizard and the party's most reliable magical consultant. He is cooperative when approached on his terms, which are advertised by the many increasingly emphatic “do not disturb” signs around his tower.
-- **[Mazzah's Tower](places/location-mazahs-tower)** — Mazzah's tower is the Helix wizard's home, workshop, and the party's principal stop for magical identification. It is larger and more comfortable inside than its exterior suggests, and repeated “do not disturb” signs are backed by a…
 - **[Quasqueton / Hollow Gate](places/location-quasqueton)** — Quasqueton, called the Hollow Gate in a damaged writ recovered from Tornar's rooms, is the party's current expedition site. After clearing the upper harpy nest and meeting Greenheart, the party continued through the upper corridors in…
 - **[The Hollow Gate Writ](active-leads/thread-hollow-gate-writ)** — The party recovered a damaged legal-looking writ from Tornar's rooms. It names the Hollow Gate of Quasqueton and grants a lawful bearer custody of its road-house, outer wall, spring, cave-mouth, stable court, and surrounding grounds,…
-- **[Beetle Potion of Animal Shifting](items/item-beetle-potion-of-animal-shifting)** — Grond found this opaque, beetle-shaped bottle in the middle drawer of a clothes cabinet in Quasqueton's hidden study.
-- **[Jewel of Barbalt](items/item-jewel-of-barbalt)** — Sab found this coconut-sized cut ruby in a wooden display case inside a trapped desk drawer in Quasqueton's hidden study. In Session 23, Mazzah identified it through the curtained portal.
+- **[Katherine Guy](people/npc-katherine-guy)** — Katherine Guy is the party's current torchbearer and camp helper. The group hired her at the Brazen Strumpet for one gold per day, rising to two on a day involving combat.
 
 ## Recent Sessions
 
+- **[Session 24 · 2026-11-22](sessions/2026_1122%20Session%2024)** — The party identified the Mother Below as Specimen IX and traced Greenheart's seed to Thornswild. Four doubles escaped Melissa's mirror before Sab shattered it and covered the shards. Oogie gained a +1 obsidian spear.
 - **[Session 23 · 2026-11-15](sessions/2026_1115%20Session%2023)** — The party explored a hidden study off Quasqueton's pool chamber, recovering papers, journals, 90 gold, two healing potions, and the Jewel of Barbalt. After resupplying at Lumpy's, the group found a smithy, a water shaft, a repairs cache,…
 - **[Session 22 · 2026-11-08](sessions/2026_1108%20Session%2022)** — In Quasqueton, the party cleared giant red centipedes from an exercise room and Sab claimed a magical lion-faced +1 shield. Thorn-bearing greenkin said two “web takers” had come up the eastern stairs, one going north and one west. In a…
-- **[Session 21 · 2026-11-01](sessions/2026_1101%20Session%2021)** — The party left Greenheart's nursery and explored more of Quasqueton's upper corridors. They subdued a many-eyed, arachnid-orc hunter and used Oogie's rapport spores to perceive a great spiderlike female controlling similar creatures and…
 
 ## The Valley of Ruin
 
