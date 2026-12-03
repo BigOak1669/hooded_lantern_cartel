@@ -21,7 +21,7 @@ Oogie is a Mycellan seer whose trances, omens, and unusual perspective make him 
 
 ## Current Situation
 
-Oogie is with the party in Melissa's bedroom in [[location-quasqueton|Quasqueton]] after [[2026_1122 Session 24|Session 24]]. Grond gave him the [[item-obsidian-spear|+1 obsidian spear]]. Oogie uncovered the mirror and tried to draw Orlin away before the doubles emerged. His double fled into the passage.
+Oogie is with the party at Erig’s room in [[location-quasqueton|Quasqueton]] after [[2026_1129 Session 25|Session 25]]. He bestowed luck on Katherine Guy, dispelled an illusory wall by touching it, read observations about Greenheart, and inspected the water shaft. He carries the [[item-obsidian-spear|+1 obsidian spear]] Grond gave him in Session 24.
 
 ## Documented Spells and Abilities
 
@@ -65,6 +65,7 @@ This is a record of confirmed choices and demonstrated abilities, not a complete
 
 - **Dern:** entered the campaign through the same strange return sequence and was told to look after Oogie.
 - **Mazzah:** the party's principal magical consultant and the person who identified Oogie's staff.
+- **Katherine Guy:** Oogie reassured her and bestowed luck after she saw her double.
 - **The Fair Church:** enabled Oogie's restoration despite Mort's hostility.
 
 ## Uncertainty
@@ -86,3 +87,4 @@ The copied tablet map is explicitly imperfect. Its larger geography should be tr
 - [Tongue of the Beast](../items/item-wooden-tongue-carving)
 - [Talisman of the Beastmaster](../items/item-claw-and-bone-talisman)
 - [Obsidian Spear](../items/item-obsidian-spear)
+- [Katherine Guy](../people/npc-katherine-guy)

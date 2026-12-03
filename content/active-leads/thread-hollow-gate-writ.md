@@ -31,6 +31,8 @@ In [[2026_1115 Session 23|Session 23]], the party finished its upper-floor sweep
 
 In [[2026_1122 Session 24|Session 24]], the party found a kitchen, refectory, and audience chamber with room to serve a large household. Hidden passages connected the audience chamber to Rogahn's and Melissa's bedrooms. Four mirror doubles remain unaccounted for, and the route to the caves is still unknown. The group learned nothing new about the writ's legal force.
 
+In [[2026_1129 Session 25|Session 25]], the group found a drinking hall connecting back to the refectory and confirmed that the old water shaft continues below the first floor. Three unidentified armored figures are in a room marked ERIG, so the expedition has more to learn about the stronghold's occupants.
+
 ## Garden Connections
 
 - [Writ of the Hollow Gate](../items/item-writ-of-hollow-gate)

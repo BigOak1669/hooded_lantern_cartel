@@ -22,6 +22,8 @@ In [[2026_1115 Session 23|Session 23]], Katherine illuminated the portrait in th
 
 In [[2026_1122 Session 24|Session 24]], Katherine kept the first-floor party in torchlight, examined Rogahn's tapestries, and inspected the perfume bottles in Melissa's room. A double resembling her fled the mirror. Katherine was shaken and stayed with the party in Melissa's room.
 
+In [[2026_1129 Session 25|Session 25]], Katherine was still shaken by the double. Oogie reassured her and bestowed luck in the drinking hall. She resumed scouting with her torch, noticed the cold draft at the eastern bedroom door, and helped light the entrance to Erig's room.
+
 ## Garden Connections
 
 - [Parent: The Brazen Strumpet](../places/location-brazen-strumpet)

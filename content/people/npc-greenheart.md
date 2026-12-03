@@ -38,6 +38,8 @@ In [[2026_1101 Session 21|Session 21]], the party killed one many-eyed hunter af
 
 In [[2026_1122 Session 24|Session 24]], the party read that the original seed was taken from elves in [[location-thornswild|Thornswild]]. The journals describe how it survived removal, seemed to draw warmth from stone, favored darkness and water, and feared fire. The researchers fused its growth with rats and hoped to put the plant and altered creatures to use. The city in Greenheart's vision remains unnamed, and no seed has been transferred to the party.
 
+In [[2026_1129 Session 25|Session 25]], papers from a first-floor room behind an illusory wall described young leaves and roots retreating from an approaching hot lamp. Their writer also observed the plant moving toward the sound of sloshing water before it was watered. The mechanism behind that response remains unknown.
+
 ## Garden Connections
 
 - [Parent: Quasqueton / Hollow Gate](../places/location-quasqueton)

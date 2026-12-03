@@ -14,6 +14,8 @@ If successful, Greenheart will provide a heart seed and asks that it be returned
 
 In [[2026_1122 Session 24|Session 24]], the party identified the controller as [[npc-mother-below|the Mother Below, Specimen IX]], and found “Seal the caves” carved into Rogahn's desk. The party is still looking for a way down and has no new information about the captives' condition.
 
+In [[2026_1129 Session 25|Session 25]], the party confirmed the first-floor opening of the water shaft and saw it continue farther down. It also found a botanist's notes on Greenheart behind an illusory wall. The party did not descend, and the notes gave no location or condition for the captives.
+
 ## Why It Matters
 
 The request gives the expedition an immediate objective involving Quasqueton's living inhabitants and a possible later journey north. The sap vision showed a seed stolen from an elven forest city by a purple-robed wizard, whom the party suspects was Zelligar. The journals trace the original seed to [[location-thornswild|Thornswild]]. The wizard's identity, the exact city, and the forest's present condition remain unconfirmed.

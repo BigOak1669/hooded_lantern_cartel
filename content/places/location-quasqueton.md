@@ -58,9 +58,15 @@ The corridor opens into a refectory with long oak tables and a raised head table
 
 A pivoting wall in the audience chamber opens into Rogahn's bedroom. The desk bears the words “Seal the caves,” and the case that held Oogie's [[item-obsidian-spear|obsidian spear]] was under the bed. A second hidden panel opens onto a passage beneath the upper staircase, leading to Melissa's bedroom. Inscriptions identify Melissa as Rogahn's partner. The room still holds the gold mirror frame and its covered shards. The shards no longer pose a threat.
 
+In [[2026_1129 Session 25|Session 25]], the southeast door from Melissa's room opened to a junction. The north branch appeared to lead to the broad staircase. On the south branch, grooves in the floor revealed a pivot into a drinking hall with benches, old tankards, and a statue of a woman in flowing silks with her arms extended in welcome. Figure and base were carved from one piece of marble. The hall's ordinary exit leads to a passage back to the refectory. The door on that connection came off its hinges and can no longer be closed.
+
+A landing farther south has a central column and three doors. Two led to old bedrooms, one with the remains of cartography supplies. The eastern door seemed to open onto stone, which rippled away when Oogie touched it. Only Grond and Orlin heard the high-pitched sound that followed. The room beyond held notes on Greenheart's roots and responses to heat and water.
+
+The widening eastern passage reaches another north–south junction. Its northern door opens to the first-floor water shaft, where a rusty chain runs through openings in the floor and ceiling. The drop continues below the light. Its southern door bears brass studs spelling **ERIG**. Gradrick's lantern revealed three armored figures kneeling with bowed heads around a battered chest toward the room's south end.
+
 ## Current Relevance
 
-The party and Katherine Guy ended Session 24 in Melissa's bedroom. Four mirror doubles ran into the hidden passage, where their tracks faded. The study records identify the silkbound controller as [[npc-mother-below|the Mother Below]] and trace Greenheart's original seed to Thornswild. Greenheart's rescue-or-peace request remains open, and access to the caves is still unconfirmed. The party has yet to connect the gray basin to Oogie's earlier vision.
+The party and Katherine Guy ended Session 25 at Erig's room. The figures and chest are untouched. Four mirror doubles escaped the previous session, and their whereabouts remain unknown. The study records identify the silkbound controller as [[npc-mother-below|the Mother Below]] and trace Greenheart's original seed to Thornswild. Greenheart's rescue-or-peace request remains open, and access to the caves is still unconfirmed. The party has yet to connect the gray basin to Oogie's earlier vision.
 
 ## Uncertainty
 

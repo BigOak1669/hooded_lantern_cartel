@@ -23,7 +23,7 @@ Orlin is a Shadow Elf Beastmaster whose shapechanging, bear-form strength, heali
 
 ## Current Situation
 
-Orlin is with the party in Melissa's bedroom in [[location-quasqueton|Quasqueton]] after [[2026_1122 Session 24|Session 24]]. His study papers identified the Mother Below as Specimen IX. He opened the hidden panel into Rogahn's room, tested the mirror, and stomped its larger shards. His double led the others into the passage.
+Orlin is with the party at Erig’s room in [[location-quasqueton|Quasqueton]] after [[2026_1129 Session 25|Session 25]]. He opened a route back to the refectory, heard the high sound at the false wall and guarded the hallway, and was first to open the brass-lettered ERIG door. His study papers from the previous session identified the Mother Below as Specimen IX.
 
 ## Documented Spells and Abilities
 

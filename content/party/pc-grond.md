@@ -21,7 +21,7 @@ Grond is a kobold pit fighter and the party's most direct front-line bruiser. He
 
 ## Current Situation
 
-Grond is with the party in Melissa's bedroom in [[location-quasqueton|Quasqueton]] after [[2026_1122 Session 24|Session 24]]. He found the panel into Rogahn's bedroom, gave the [[item-obsidian-spear|spear]] from under the bed to Oogie, and found a tortoiseshell comb in Melissa's dresser. He confirmed where the doubles' footprints faded. He still holds the [[item-beetle-potion-of-animal-shifting|beetle transformation potion]].
+Grond is with the party at Erig’s room in [[location-quasqueton|Quasqueton]] after [[2026_1129 Session 25|Session 25]]. He opened the way to the drinking hall and first-floor water shaft, recovered the botanist’s papers, and was one of two companions to hear a high-pitched sound at the false wall. He still holds the [[item-beetle-potion-of-animal-shifting|beetle transformation potion]].
 
 ## Documented Spells and Abilities
 
