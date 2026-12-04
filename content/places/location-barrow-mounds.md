@@ -31,6 +31,7 @@ The Barrow Mounds are a fog-bound field of ancient burial sites outside Helix. T
 - **Northern barrow:** the party fought a gray ooze, freed Ikram and Tiramel, and learned of Nabo's betrayal.
 - **Mound north of the obelisk:** a note connected this area to the spent chalice and helped bring the Steel Bone mystery into focus.
 - **Prominent shaft barrow:** marked skeletons and a trap killed Oogie before the party carried him back to Helix.
+- **First northern mound on Vakish's map:** two pivoting walls hid a fungal crypt and an altar room. The party found a gas vent in the black-eyed statue and a mechanical snake in the spiked pit. They carried the Owl of Magnus and one jackal out in [[2026_0405 Session 09|Session 09]] and returned for the second statue in [[2026_0419 Session 10|Session 10]].
 - **Vakish's three-mound lead:** yielded the gold jackals, the Belt of the Thornswild, the Cloak of Elvenkind, and the chaotic tablet-map clue.
 
 ## Connections

@@ -16,6 +16,7 @@ Mazzah is Helix's eccentric wizard and the party's most reliable magical consult
 
 - Studied Werner's silver goblet and demonstrated that it could produce mead once per day before its magic ran out.
 - Identified the potion of invisibility, bag of holding, Owl of Magnus, Cloak of Elvenkind, and Staff of the Cobra.
+- In [[2026_0405 Session 09|Session 09]], tested the owl with Grond, identified the Alarm scroll, and kept both finds for safekeeping. The party retrieved the owl in Session 12.
 - Marked the mound north of the obelisk on the party's map.
 - Keeps unusual objects for study and has become a trusted custodian for dangerous magic.
 

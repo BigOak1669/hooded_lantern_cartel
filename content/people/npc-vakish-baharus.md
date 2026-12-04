@@ -12,6 +12,7 @@ Vakish Baharus owns the [[location-rose-quartz|Rose Quartz]], where he appraises
 
 - Identified the four amber vials as perfume and bought them with a gold ring.
 - Supplied the three-mound lead that produced two gold jackals and the Belt of the Thornswild.
+- In [[2026_0405 Session 09|Session 09]], paid 120 gp up front for both gold jackals and the gems while one statue was still in the mound. The party delivered the second in Session 12.
 - Bought the diamond rings and ornate urn recovered from the third mound.
 - Let Grond keep the Belt of the Thornswild in exchange for the return of Vakish's protective cloak.
 - Bought the party's Session 17 chest, ordinary valuables, clockwork cobra heart, precision spring, and other offered components for 200 gold. Oogie retained the venom reservoir.

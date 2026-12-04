@@ -4,8 +4,8 @@ tags: [campaign, items]
 unlisted: true
 ---
 
-<meta http-equiv="refresh" content="0; url=../places/location-third-vakish-mound">
+<meta http-equiv="refresh" content="0; url=../places/location-barrow-mounds">
 
 # Moved: Gold Jackal Statue
 
-This entry is now presented within [Third Vakish Mound](../places/location-third-vakish-mound).
+This entry is now presented within [The Barrow Mounds](../places/location-barrow-mounds).

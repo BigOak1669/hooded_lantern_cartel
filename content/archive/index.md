@@ -31,7 +31,7 @@ nav_order: 9
 - **Cloak of the Traveler** <small>(Items)</small> — Earlier protective cloak from Vakish Baharus that guarded against fire and cold. The party returned it in Session 12 when choosing to keep the Belt of the Thornswild.
 - **Plant-Speaking Draught** <small>(Items)</small> — Mazzah gave this root-choked concoction to Gradrick after accepting Tornar's journals for study. He said it would allow the drinker to speak with plants; Sab's use in Session 20 demonstrated that effect.
 - **Wand of Unlife** <small>(Items)</small> — A wand shaped like an oversized finger bone, held by Tornar during the attempted animation of Mara and other prepared dead.
-- **Shag Hag** <small>(Party)</small> — Shag Hag was Spencer's character and appeared in the Session 09 party record. The surviving campaign material does not establish a class, history, or later activity, and Shag Hag is not on the current roster.
+- **Shag Hag** <small>(Party)</small> — Shag Hag was Spencer's half-orc knight. The group recalled that Shag Hag fought beside them during the feast raid, then invited them on the next expedition. In Session 09, Shag Hag fought the fungal masses with a razor chain and helped…
 - **Finn** <small>(People)</small> — Lantern-bearer and guide hired by the party for Barrow Mounds expeditions, useful under pressure but transactional enough to make his cut and head for town once the job was done.
 - **Harlan** <small>(People)</small> — Young man killed before the session, likely the ghoul victim found on the road to Helix.
 - **Ikram** <small>(People)</small> — Human Iron Chain fighter freed from the northern barrow who briefly aligned with the party before being murdered by Nabu during the camp confrontation outside Helix.

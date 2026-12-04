@@ -24,7 +24,7 @@ This timeline tracks the campaign's major changes, not every room, purchase, or 
 
 ## The Vakish Mounds and Thornswild
 
-- **2026-04-05 — [[2026_0405 Session 09|Session 09]]:** The party recovered the Owl of Magnus, gold jackals, gems, and an Alarm scroll from the first Vakish mound.
+- **2026-04-05 — [[2026_0405 Session 09|Session 09]]:** The party cleared the first northern mound on Vakish's map and left the Owl of Magnus and an Alarm scroll with Mazzah. Vakish paid 120 gp for the gems and both gold jackals before the party retrieved the second statue.
 - **2026-04-19 — [[2026_0419 Session 10|Session 10]]:** A flooded tomb yielded the Charm Person scroll, and the party opened the third Vakish mound.
 - **2026-05-03 — [[2026_0503 Session 11|Session 11]]:** Grond claimed the hero belt and the party defeated the animated lizardfolk battle tableau.
 - **2026-05-17 — [[2026_0517 Session 12|Session 12]]:** The party recovered Thornswild lore and a fading map toward Castle Zentolin, then discovered the serpent-and-skull marked mound.
